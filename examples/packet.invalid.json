@@ -13,8 +13,5 @@
     }
   ],
   "source_summary": {},
-  "limitations": [],
-  "raw_payload": {
-    "customer_id": "real-customer"
-  }
+  "limitations": []
 }

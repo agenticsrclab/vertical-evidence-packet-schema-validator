@@ -12,5 +12,5 @@ test("invalid packet fails", () => {
   const report = validatePacketFile(path.resolve("examples/packet.invalid.json"));
   assert.equal(report.ok, false);
   assert.ok(report.findings.some((finding) => finding.code === "confidence.invalid"));
-  assert.ok(report.findings.some((finding) => finding.code === "privacy.private_payload"));
+  assert.ok(report.findings.some((finding) => finding.code === "verdict.invalid"));
 });

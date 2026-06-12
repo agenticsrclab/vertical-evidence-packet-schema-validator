@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agenticsrclab.org/schemas/vertical-packet.schema.json",
+  "title": "Vertical Evidence Packet",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "target_type",
+    "target_id",
+    "verdict",
+    "confidence",
+    "good",
+    "bad",
+    "ugly",
+    "evidence_refs",
+    "source_summary",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^verticalos\\.packet\\."
+    },
+    "target_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verdict": {
+      "type": "string",
+      "enum": ["review", "watch", "candidate", "avoid", "insufficient_evidence"]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "good": {
+      "type": "array"
+    },
+    "bad": {
+      "type": "array"
+    },
+    "ugly": {
+      "type": "array"
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "source", "url_or_citation"]
+      }
+    },
+    "source_summary": {
+      "type": "object"
+    },
+    "limitations": {
+      "type": "array"
+    }
+  }
+}

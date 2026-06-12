@@ -1,0 +1,27 @@
+{
+  "schema_version": "verticalos.packet.v1",
+  "target_type": "supplier",
+  "target_id": "supplier:demo-001",
+  "verdict": "review",
+  "confidence": 0.72,
+  "good": [
+    "Synthetic public example has stable identifiers."
+  ],
+  "bad": [],
+  "ugly": [],
+  "evidence_refs": [
+    {
+      "id": "ev-001",
+      "source": "synthetic-fixture",
+      "url_or_citation": "examples/packet.valid.json",
+      "summary": "Synthetic evidence reference."
+    }
+  ],
+  "source_summary": {
+    "source_count": 1,
+    "error_count": 0
+  },
+  "limitations": [
+    "Synthetic fixture only."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "@agenticsrclab/vertical-evidence-packet-schema-validator",
+  "version": "0.1.0",
+  "description": "Validate generic vertical intelligence packet schemas, evidence references, source summaries, and limitations.",
+  "type": "module",
+  "bin": {
+    "vertical-packet-validator": "./bin/vertical-packet-validator.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "smoke": "node ./bin/vertical-packet-validator.js validate ./examples/packet.valid.json --json"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "schemas",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "schema",
+    "evidence",
+    "intelligence",
+    "validation",
+    "agent-tools",
+    "vertical-ai"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agenticsrclab/vertical-evidence-packet-schema-validator.git"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

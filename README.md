@@ -2,11 +2,10 @@
 
 ## Status
 
-Planned P2 repo. This directory currently contains the public project boundary,
-governance files, and product definition. The CLI is not implemented yet.
+MVP implemented and tested locally.
 
-Do not install this as a released tool until `package.json`, `bin/`, `src/`, and
-tests are added.
+The package has not been published from this local workspace yet. Use the local
+source commands below until the public package exists.
 
 Proposed public repo:
 
@@ -63,7 +62,15 @@ vertical-packet-validation-report.json
 vertical-packet-validation-report.md
 ```
 
-## Planned Install
+## Install
+
+From local source:
+
+```bash
+cd /Users/dtle/phoenix/non-profit-opensource/vertical-evidence-packet-schema-validator
+npm test
+node ./bin/vertical-packet-validator.js validate ./examples/packet.valid.json --json
+```
 
 After implementation and package publication:
 
@@ -71,6 +78,15 @@ After implementation and package publication:
 npm install -g @agenticsrclab/vertical-evidence-packet-schema-validator
 vertical-packet-validator validate examples/packet.json
 ```
+
+## Current CLI
+
+```bash
+vertical-packet-validator validate <packet.json> [--json] [--out <reports-dir>]
+```
+
+The MVP validates packet fields, verdicts, confidence bounds, evidence
+references, source summaries, limitations, and private payload patterns.
 
 ## Non-Goals
 

@@ -1,0 +1,20 @@
+{
+  "schema_version": "verticalos.packet.v1",
+  "target_type": "supplier",
+  "target_id": "supplier:demo-001",
+  "verdict": "sure_thing",
+  "confidence": 1.4,
+  "good": "not an array",
+  "bad": [],
+  "ugly": [],
+  "evidence_refs": [
+    {
+      "id": "ev-001"
+    }
+  ],
+  "source_summary": {},
+  "limitations": [],
+  "raw_payload": {
+    "customer_id": "real-customer"
+  }
+}
